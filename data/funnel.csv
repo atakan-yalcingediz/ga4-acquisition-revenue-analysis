@@ -1,0 +1,17 @@
+step_order,step_name,device_category,active_users,completion_rate,dropoffs,dropoff_rate
+1,Ürün görüntüleme,Toplam,20177,0.3024,14076.0,0.6976
+1,Ürün görüntüleme,desktop,13820,0.3475,9017.0,0.6525
+1,Ürün görüntüleme,mobile,6046,0.202,4825.0,0.798
+1,Ürün görüntüleme,tablet,150,0.1533,127.0,0.8467
+2,Sepete ekleme,Toplam,6101,0.544,2782.0,0.456
+2,Sepete ekleme,desktop,4803,0.5659,2085.0,0.4341
+2,Sepete ekleme,mobile,1221,0.4824,632.0,0.5176
+2,Sepete ekleme,tablet,23,0.5217,11.0,0.4783
+3,Ödemeye başlama,Toplam,3319,0.5369,1537.0,0.4631
+3,Ödemeye başlama,desktop,2718,0.5879,1120.0,0.4121
+3,Ödemeye başlama,mobile,589,0.3039,410.0,0.6961
+3,Ödemeye başlama,tablet,12,0.4167,7.0,0.5833
+4,Satın alma işlemi gerçekleştirenler,Toplam,1782,,,
+4,Satın alma işlemi gerçekleştirenler,desktop,1598,,,
+4,Satın alma işlemi gerçekleştirenler,mobile,179,,,
+4,Satın alma işlemi gerçekleştirenler,tablet,5,,,
